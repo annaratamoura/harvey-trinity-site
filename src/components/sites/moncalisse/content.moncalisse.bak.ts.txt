@@ -1,0 +1,165 @@
+export const SOURCE_ORIGIN = "https://www.moncalisse.com";
+export const ASSET_BASE = "/sites/moncalisse";
+
+/** Links to pages outside the cloned scope point to the live site. */
+export const src = (path: string) => `${SOURCE_ORIGIN}${path}`;
+export const asset = (path: string) => `${ASSET_BASE}${path}`;
+
+export const languages = [
+  { code: "it", href: src("/it"), active: false },
+  { code: "en", href: "/en", active: true },
+  { code: "de", href: src("/de"), active: false },
+] as const;
+
+export const menuItems = [
+  { label: "Origins", href: src("/en/origins"), image: asset("/media/menu/Moncalisse_menu_1.avif") },
+  { label: "Winery", href: src("/en/architecture"), image: asset("/media/menu/Cantina_menu_1.avif") },
+  { label: "Vineyards", href: src("/en/vineyards"), image: asset("/media/menu/Vigneti_menu_1.avif") },
+  { label: "Wines", href: src("/en/wines"), image: asset("/media/menu/Untitled-design-3.avif") },
+  { label: "Hospitality", href: src("/en/hospitality"), image: asset("/media/menu/hires.tobias.kaser.007.avif") },
+] as const;
+
+export const socials = [
+  { label: "Instagram", href: "https://www.instagram.com/moncalisse/" },
+  { label: "Facebook", href: "https://www.facebook.com/profile.php?id=61577521072694" },
+] as const;
+
+export const newsLink = { label: "News & Awards", href: src("/en/news") };
+
+export const heroSlides = [
+  {
+    landscape: asset("/media/slideshow/hires.tobias.kaser.002_1920.avif"),
+    portrait: asset("/media/slideshow/hires.tobias.kaser.002_1200.avif"),
+  },
+  {
+    landscape: asset("/media/slideshow/2_1920.avif"),
+    portrait: asset("/media/slideshow/2_1200.avif"),
+  },
+  {
+    landscape: asset("/media/slideshow/hires.tobias.kaser.006_1920.avif"),
+    portrait: asset("/media/slideshow/hires.tobias.kaser.006_1200.avif"),
+  },
+] as const;
+
+export const weather = {
+  place: "Moncalisse Vineyard",
+  temperature: "5.0°C",
+  wind: "0.0 m/s",
+  humidity: "70.1%",
+};
+
+export const intro = {
+  title: "Moncalisse, High-altitude Trentodoc at its finest",
+  paragraphs: [
+    "Founded in 2016 by Julia and Karoline Walch of the historic winemaking family from Alto Adige, Moncalisse was created with a desire to showcase a truly unique terroir at the foothills of Monte Calisio.",
+    "Twelve hectares of vineyards, including a prized parcel of historic Chardonnay vines at the heart of the estate, yield exclusively Riserva wines with extended bottle aging. These wines are authentic expressions of a terroir where the mountain and the passage of time unite, creating sparkling wines of extraordinary purity, finesse, and longevity.",
+  ],
+};
+
+export const heartOfTheLand = {
+  title: "IN THE HEART OF THE LAND",
+  paragraphs: [
+    "Moncalisse was established in the foothills of Monte Calisio, 600 meters above sea level, as an estate whose name embodies the spirit of its origin. Twelve hectares of vineyards stretch across a single slope, where soil, climate, and history come together to create an extraordinary terroir.",
+    null,
+    "This mountain, rich in history and charm, preserves ancient rock carvings that tell of long-gone communities and a profound connection with nature.",
+    "Today, Moncalisse honors this legacy, transforming the land’s quiet strength into Trentodoc wines of exceptional elegance.",
+  ],
+  image: {
+    sm: asset("/media/contents/2.L1062399_800.avif"),
+    lg: asset("/media/contents/2.L1062399_1200.avif"),
+    width: 1664,
+    height: 2500,
+  },
+};
+
+export const vineyardImage = {
+  sm: asset("/media/contents/M_1_1_800.avif"),
+  md: asset("/media/contents/M_1_1_1600.avif"),
+  lg: asset("/media/contents/M_1_1.avif"),
+  width: 2500,
+  height: 1359,
+};
+
+export const forceOfNature = {
+  title: "Force of nature",
+  paragraphs: [
+    "Moncalisse’s vineyards are a quiet, intimate place where winemaking expertise and respect for the land come together in perfect harmony.",
+    "Nature is carefully nurtured through sustainable practices and a focus on biodiversity, allowing each vine to reveal its true character.",
+  ],
+  paragraphAfterBreak:
+    "Here, altitude, microclimate, and varied soils merge in subtle balance, producing refined, enduring sparkling wines where elegance and freshness mingle with a gentle strength, the unmistakable signature of Moncalisse.",
+  link: { label: "OUR origins", href: src("/en/origins") },
+  image: {
+    sm: asset("/media/contents/home-natural-ambition_800.avif"),
+    lg: asset("/media/contents/home-natural-ambition_1200.avif"),
+    width: 1325,
+    height: 1667,
+  },
+};
+
+export const news = {
+  pretitle: "News",
+  title: "Aperitivo nel Bosco di Natale",
+  text: "We look forward to seeing you on both evenings from 5 pm to 9 pm for a Christmas toast on our terrace, accompanied by the music of @peroots.music (DJ) and grilled Delicacies by Vecchia Segheria!",
+  link: { label: "Read the article", href: src("/en/news/aperitivo-nel-bosco-di-natale") },
+  image: {
+    sm: asset("/media/news/Aperitivo-al-Bosco-Natalizio-Social-Media-1000-x-1500-px-Sito-MCL_500.avif"),
+    lg: asset("/media/news/Aperitivo-al-Bosco-Natalizio-Social-Media-1000-x-1500-px-Sito-MCL.avif"),
+    width: 1000,
+    height: 1500,
+    alt: "Aperitivo nel Bosco di Natale",
+  },
+};
+
+export const sections = [
+  {
+    title: "Architecture",
+    href: src("/en/architecture"),
+    background: { sm: asset("/media/sezioni/Cantina-retro-icona_800.avif"), lg: asset("/media/sezioni/Cantina-retro-icona_1600.avif") },
+    image: asset("/media/sezioni/Cantina-icona.avif"),
+    alt: "Moncalisse - Architecture",
+    text: "An endeavor that combines precision and harmony, with graceful, flowing lines inspired by the contours of the vineyard, forming an architectural language that conveys history, identity, and vision for the future.",
+    cta: "Discover the architecture",
+  },
+  {
+    title: "Vineyards",
+    href: src("/en/vineyards"),
+    background: { sm: asset("/media/sezioni/Vitigni-retro-icona_800.avif"), lg: asset("/media/sezioni/Vitigni-retro-icona_1600.avif") },
+    image: asset("/media/sezioni/Vigneti-icona.avif"),
+    alt: "Moncalisse - Vineyards",
+    text: "Spanning twelve hectares, the vineyards thrive in the cool mountain climate of Trentino. In this unique terroir, each grape reaches perfect balance and complexity, producing sparkling wines of rare finesse and elegance.",
+    cta: "Discover the vineyards",
+  },
+  {
+    title: "Wines",
+    href: src("/en/wines"),
+    background: { sm: asset("/media/sezioni/Vini-retro-icona_800.avif"), lg: asset("/media/sezioni/Vini-retro-icona_1600.avif") },
+    image: asset("/media/sezioni/Untitled-Design-1.avif"),
+    alt: "Moncalisse - Wines",
+    text: "Moncalisse transforms Trentodoc into a unique experience, producing enduring wines of remarkable complexity and elegance. Crafted using the traditional method, they authentically express the spirit of excellence and the distinctive character of this denomination.",
+    cta: "Discover the wines",
+  },
+  {
+    title: "Hospitality",
+    href: src("/en/hospitality-old"),
+    background: { sm: asset("/media/sezioni/hires.tobias.kaser.046.jpg"), lg: asset("/media/sezioni/hires.tobias.kaser.046.jpg") },
+    image: asset("/media/sezioni/hires.tobias.kaser.046_1.jpg"),
+    alt: "Moncalisse - Hospitality",
+    text: "At Moncalisse, each visit unfolds as a sensory journey: from the vineyards to tastings, the wine shop, and the bistro, every experience is designed to reveal the vibrant, authentic essence of a unique endeavor, brought together by light, aromas, and terroir.",
+    cta: "Discover the hospitality",
+  },
+] as const;
+
+export const footer = {
+  shortcuts: [
+    { label: "Press Kit", href: src("/en/press-kit") },
+    { label: "Jobs", href: src("/en/company-info/jobs") },
+    { label: "News & Awards", href: src("/en/news") },
+  ],
+  legal: [
+    { label: "Company Info", href: src("/en/company-info") },
+    { label: "Privacy policy", href: src("/en/privacy-policy") },
+    { label: "Cookie policy", href: src("/en/cookie-policy") },
+  ],
+  credits: { href: "https://www.thebrandingcrew.com", title: "web digital social media agency" },
+};
