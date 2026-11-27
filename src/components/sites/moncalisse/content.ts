@@ -177,19 +177,13 @@ export const sections = [
     background: { sm: ht("/sections/prelude-bg_800.jpg"), lg: ht("/sections/prelude-bg_1600.jpg") },
     image: ht("/sections/prelude.jpg"),
     portrait: true,
+    gallery: [
+      { src: ht("/sections/prelude.jpg"), alt: "Harvey Trinity - Prelude bottle" },
+      { src: ht("/sections/prelude-label_1600.jpg"), full: ht("/sections/prelude-label-full.jpg"), alt: "Harvey Trinity - Prelude label, 2025 Malbec, Mendoza Argentina", label: true },
+    ],
     alt: "Harvey Trinity - Prelude",
     text: "The voice before the vows. Prelude is the first chapter of the Legacy: a pure Malbec from organic grapes, arriving in January 2027, that introduces the house, the man and the promise before the seven covenants of Covenant Cellars are opened. Every legacy begins with a first word. This is ours.",
     cta: "Discover Prelude",
-  },
-  {
-    title: "The Prelude label",
-    href: ht("/sections/prelude-label-full.jpg"),
-    background: { sm: ht("/sections/prelude-bg_800.jpg"), lg: ht("/sections/prelude-bg_1600.jpg") },
-    image: ht("/sections/prelude-label_1600.jpg"),
-    label: true,
-    alt: "Harvey Trinity - Prelude label, 2025 Malbec, Mendoza Argentina",
-    text: "The label, whole. A sword in stone, a vine just beginning to climb it, and the Andes behind. Open it to see every line.",
-    cta: "View full size",
   },
   {
     title: "The Covenants",

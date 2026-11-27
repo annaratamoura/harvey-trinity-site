@@ -1275,3 +1275,29 @@ html.mc-lock-gate body {
 .mc-title2.mc-title2--half { font-size: clamp(var(--title-size) / 4.2, 2.1vw, var(--title-size) / 2.5); }
 
 .mc-video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #000; }
+
+/* In-card gallery (Prelude: bottle / full label) */
+.mc-gallery { position: relative; display: flex; align-items: center; justify-content: center; }
+.mc-gallery .mc-gallery__zoom { display: block; margin: 0 auto; cursor: zoom-in; }
+.mc-gallery__arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  width: 2.4em;
+  height: 2.4em;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  background: rgba(245, 241, 232, 0.85);
+  color: var(--contrast-dark, #2a1f16);
+  font-size: 1em;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.2s ease, opacity 0.2s ease;
+}
+.mc-gallery__arrow:hover { background: #fff; }
+.mc-gallery__arrow--prev { left: 0.25em; }
+.mc-gallery__arrow--next { right: 0.25em; }
+.mc-gallery__dots { position: absolute; bottom: -1.1em; left: 0; right: 0; display: flex; justify-content: center; gap: 0.4em; }
+.mc-gallery__dots span { width: 0.4em; height: 0.4em; border-radius: 50%; background: currentColor; opacity: 0.3; }
+.mc-gallery__dots span.is-active { opacity: 1; }
