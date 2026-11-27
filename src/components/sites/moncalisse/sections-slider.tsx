@@ -137,13 +137,15 @@ export function SectionsSlider() {
                 className="mc-sections__link"
                 tabIndex={clone || index !== active ? -1 : undefined}
                 draggable={false}
+                target={"label" in section && section.label ? "_blank" : undefined}
+                rel={"label" in section && section.label ? "noopener noreferrer" : undefined}
               >
                 <div className="mc-sections__counter">
                   <span>{pad(index + 1)}</span>
                   <span className="mc-sections__total">{pad(COUNT)}</span>
                 </div>
                 <h3 className="mc-sections__title">{section.title}</h3>
-                <div className={`mc-sections__image${"portrait" in section && section.portrait ? " mc-sections__image--portrait" : ""}`}>
+                <div className={`mc-sections__image${"portrait" in section && section.portrait ? " mc-sections__image--portrait" : ""}${"label" in section && section.label ? " mc-sections__image--label" : ""}`}>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={section.image} alt={section.alt} width={800} height={400} loading="lazy" draggable={false} />
                 </div>

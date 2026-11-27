@@ -182,6 +182,16 @@ export const sections = [
     cta: "Discover Prelude",
   },
   {
+    title: "The Prelude label",
+    href: ht("/sections/prelude-label-full.jpg"),
+    background: { sm: ht("/sections/prelude-bg_800.jpg"), lg: ht("/sections/prelude-bg_1600.jpg") },
+    image: ht("/sections/prelude-label_1600.jpg"),
+    label: true,
+    alt: "Harvey Trinity - Prelude label, 2025 Malbec, Mendoza Argentina",
+    text: "The label, whole. A sword in stone, a vine just beginning to climb it, and the Andes behind. Open it to see every line.",
+    cta: "View full size",
+  },
+  {
     title: "The Covenants",
     href: "#covenants",
     background: { sm: ht("/sections/covenants-seven-bg.jpg"), lg: ht("/sections/covenants-seven-bg.jpg") },

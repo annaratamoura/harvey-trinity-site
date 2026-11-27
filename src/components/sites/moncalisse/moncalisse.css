@@ -951,6 +951,17 @@ html.mc-lock-gate body {
   max-height: 46vh;
   margin: 0 auto;
 }
+/* Full label: never cropped, never covered. Shown whole, scaled to fit. */
+.mc-sections__image--label img {
+  aspect-ratio: auto;
+  width: auto;
+  max-width: 100%;
+  max-height: 56vh;
+  height: auto;
+  margin: 0 auto;
+  object-fit: contain;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+}
 .mc-sections__text p { margin: 0; }
 .mc-sections__footer { margin-top: auto; }
 .mc-sections__paging {
